@@ -1,1 +1,3 @@
 Welcome to the UBrew wiki!
+
+As an enthusiast of the art of brewing craft beer in your own home I have developed an app aimed at bringing fellow homebrewers together to share and show off their own hand-made brews with each other.  Search for tried and true brews created by other users as well as upload recipes of your own for others to try!  All with a feedback system that allows you and others to give praise (or notes) on all recipes shared on site for the benefit and enlightenment of all.  
