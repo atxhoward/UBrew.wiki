@@ -17,12 +17,8 @@
 - Provide the name and style of the Brew 
 - Brief description of flavour profile 
 - Ingredients List --> link to Ingredients Table 
-  - Malt 1
-  - Malt 2
-  - Speciality Malt (optional) 
-  - Starting Hops 
-  - Middle hops (optional) 
-  - Finishing Hops
+  - Malts
+  - Hops 
   - Yeast 
 - Desired OG/FG
 - Desired ABV%
