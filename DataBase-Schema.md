@@ -1,1 +1,1 @@
-<img src="UBrew-DB-Schema.png">
+<img src="DB-Schema.png">
